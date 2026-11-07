@@ -6,7 +6,7 @@
 
 ## English
 
-macOS 14 or later · Apple Silicon.
+macOS 14 or later (Apple Silicon) · Windows 10 / 11.
 
 Validation date: 6 November 2026 · application 1.3.13 (21).
 
@@ -30,7 +30,7 @@ Validation date: 6 November 2026 · application 1.3.13 (21).
 
 ## Français
 
-macOS 14 ou version ultérieure · Apple Silicon.
+macOS 14 ou version ultérieure (Apple Silicon) · Windows 10 / 11.
 
 Validation du 6 novembre 2026 · application 1.3.13 (21).
 
@@ -54,7 +54,7 @@ Validation du 6 novembre 2026 · application 1.3.13 (21).
 
 ## Español
 
-macOS 14 o posterior · Apple Silicon.
+macOS 14 o posterior (Apple Silicon) · Windows 10 / 11.
 
 Validación: 6 de noviembre de 2026 · aplicación 1.3.13 (21).
 
@@ -78,7 +78,7 @@ Validación: 6 de noviembre de 2026 · aplicación 1.3.13 (21).
 
 ## Deutsch
 
-macOS 14 oder neuer · Apple Silicon.
+macOS 14 oder neuer (Apple Silicon) · Windows 10 / 11.
 
 Validierung: 6. November 2026 · Anwendung 1.3.13 (21).
 
