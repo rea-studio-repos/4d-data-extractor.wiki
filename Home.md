@@ -14,8 +14,6 @@ Recovery may sometimes remain possible even if resource forks are missing or dam
 
 4D Data Extractor opens SIT archives and SITX variants supported by its built-in readers directly, without first extracting them in another application.
 
-Some SITX variants, including Method 34, may require an additional StuffIt reader. SIT/SITX support does not mean that every compression method is self-contained.
-
 macOS 14 or later (Apple Silicon) · Windows 10 / 11.
 
 Validation date: 6 November 2026 · application 1.3.13 (21).
@@ -47,8 +45,6 @@ Pour une base provenant de Mac OS Classic, il est préférable de réunir la str
 Même si les forks de ressources sont manquants ou endommagés, une récupération peut parfois rester possible lorsque la structure et les données nécessaires sont encore lisibles.
 
 4D Data Extractor ouvre directement les archives SIT et les variantes SITX compatibles avec ses lecteurs intégrés, sans décompression préalable dans un autre programme.
-
-Certaines variantes SITX, notamment Method 34, peuvent nécessiter un lecteur StuffIt complémentaire. La prise en charge de SIT/SITX ne signifie donc pas que toutes leurs méthodes de compression sont autonomes.
 
 macOS 14 ou version ultérieure (Apple Silicon) · Windows 10 / 11.
 
@@ -82,8 +78,6 @@ A veces es posible recuperar los datos aunque los forks de recursos falten o est
 
 4D Data Extractor abre directamente los archivos SIT y las variantes SITX compatibles con sus lectores integrados, sin descomprimirlos previamente en otro programa.
 
-Algunas variantes SITX, incluida Method 34, pueden necesitar un lector StuffIt adicional. La compatibilidad con SIT/SITX no significa que todos sus métodos de compresión sean autónomos.
-
 macOS 14 o posterior (Apple Silicon) · Windows 10 / 11.
 
 Validación: 6 de noviembre de 2026 · aplicación 1.3.13 (21).
@@ -115,8 +109,6 @@ Bei einer Datenbank aus Mac OS Classic empfehlen wir, Struktur- und Datendatei g
 Auch bei fehlenden oder beschädigten Resource Forks kann eine Wiederherstellung manchmal möglich sein, sofern die benötigte Struktur und die Daten noch lesbar sind.
 
 4D Data Extractor öffnet SIT-Archive und SITX-Varianten, die seine integrierten Leser unterstützen, direkt. Ein vorheriges Entpacken in einem anderen Programm ist nicht erforderlich.
-
-Einige SITX-Varianten, darunter Method 34, können einen zusätzlichen StuffIt-Leser benötigen. Die Unterstützung von SIT/SITX bedeutet daher nicht, dass alle Kompressionsmethoden eigenständig verarbeitet werden.
 
 macOS 14 oder neuer (Apple Silicon) · Windows 10 / 11.
 
